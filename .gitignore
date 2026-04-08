@@ -2,7 +2,15 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+data/
+env/
+.venv/
+airflow/logs/
+__pycache__/
+*.zip
+*.json
+.DS_Store
+.env
 # C extensions
 *.so
 
@@ -205,3 +213,4 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
